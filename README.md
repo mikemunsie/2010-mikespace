@@ -22,10 +22,6 @@ Then open http://localhost:3000.
 | --- | --- |
 | `munstrocity` | `mikespace` |
 
-Every seeded profile uses that same password, including `lucy`, `dawn`, `parishable`, and the `ima_cpu` accounts. Lucy, Dawn, and the computer users stay online so chat and the green online icon work without a second browser.
-
-Mike's account is in Joshua, Texas. Search starts at women ages 18–35 within 50 miles, so the first results are people nearby.
-
 ## What happens locally
 
 - The first page load creates `data/mikespace.sqlite`, imports `admin/zips.txt`, and seeds the sample profiles. Later visits reuse that file.
