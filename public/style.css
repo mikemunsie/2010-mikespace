@@ -1,0 +1,21 @@
+body {
+ font-family:arial;
+ font-size:11px;
+ background-position:center top;
+ background-image:url(images/bg.jpg);
+ background-repeat:repeat-y;
+}
+
+table {
+ font-size:10pt;
+}
+
+a {
+ font-size:11pt;
+ color:#5555dd;
+}
+
+.copyright {
+ color:#000000;
+ font-size:8pt;
+ }
